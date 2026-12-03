@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="81" height="44" viewBox="0 0 81 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="icon_youtube_81x44 1" clip-path="url(#clip0_0_191)">
+<path id="bg" d="M70 0H11C4.92487 0 0 4.92487 0 11V33C0 39.0751 4.92487 44 11 44H70C76.0751 44 81 39.0751 81 33V11C81 4.92487 76.0751 0 70 0Z" fill="#FF0000"/>
+<path id="play" d="M32.5 11V33L51.5 22L32.5 11Z" fill="white" stroke-width="2.4" stroke-linejoin="round" stroke="white"/>
+</g>
+<defs>
+<clipPath id="clip0_0_191">
+<rect width="81" height="44" fill="white"/>
+</clipPath>
+</defs>
+</svg>
