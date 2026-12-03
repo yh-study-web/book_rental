@@ -23,6 +23,9 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          # PNG/JPG 등 Git LFS로 관리하는 이미지 원본까지 내려받습니다.
+          lfs: true
 
       - name: Set up pnpm
         uses: pnpm/action-setup@v4

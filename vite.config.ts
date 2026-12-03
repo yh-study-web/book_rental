@@ -12,7 +12,14 @@ export default defineConfig(({ mode }) => {
   const emitSourcemaps = mode === "development";
 
   return {
-    base: process.env.FIGMA_PUBLIC_URL ? `${process.env.FIGMA_PUBLIC_URL}/` : "./",
+    // GitHub Pages 프로젝트 사이트는 저장소 경로를 포함해야 합니다.
+    // Figma 미리보기 URL이 있으면 우선 적용하고, GitHub Actions 배포에서는
+    // /book_rental/ 경로를 사용합니다. 로컬 개발은 상대 경로를 유지합니다.
+    base: process.env.FIGMA_PUBLIC_URL
+      ? `${process.env.FIGMA_PUBLIC_URL}/`
+      : process.env.GITHUB_ACTIONS === "true"
+        ? "/book_rental/"
+        : "./",
     build: {
       sourcemap: emitSourcemaps ? "inline" : false,
       minify: !emitSourcemaps,
